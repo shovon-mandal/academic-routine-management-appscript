@@ -1,0 +1,11 @@
+Validation Report
+=================
+
+Created from uploaded Apps Script files:
+- Pasted code.js -> routine-builder-full/Code.gs
+- Pasted code (2).js -> routine-viewer-protected-pdf/Code.gs
+
+Notes:
+- Pasted decorative block comments in Pasted code.js were corrected so the script is readable as code.
+- The two scripts are kept as separate Apps Script projects to avoid duplicate function-name conflicts.
+- No Google Sheet data, real routine workbook, private PDF, or Drive file is included.

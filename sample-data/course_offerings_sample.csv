@@ -1,0 +1,6 @@
+Serial,Course Code,Course Title,Credit,Section,Teacher,Room,EVE
+1,CSE1101,Structured Programming,3,Sec_3B,ABC,Room-101,
+2,CSE1102,Structured Programming Lab,1.5,Sec_3B,ABC,Lab-1,
+3,CSE2101,Object Oriented Programming,3,Sec_3C,DEF,Room-203,
+4,CSE2102,Object Oriented Programming Lab,1.5,Sec_3C,DEF,Lab-2,
+5,CSE3101,Database Management Systems,3,Sec_4C,GHI,Room-301,EVE

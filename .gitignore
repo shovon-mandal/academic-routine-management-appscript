@@ -1,0 +1,21 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Google Apps Script local/clasp state
+.clasp.json
+.clasprc.json
+node_modules/
+
+# Private exports / real institutional data
+private/
+exports/
+*.xlsx
+*.xls
+*.pdf
+*.csv
+
+# Keep sample CSVs only if intentionally anonymized
+!sample-data/*.csv
